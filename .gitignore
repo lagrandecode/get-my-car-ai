@@ -1,0 +1,32 @@
+# Flutter / Dart
+app/.dart_tool/
+app/.packages
+app/.pub-cache/
+app/.pub/
+app/build/
+app/**/doc/api/
+app/**/ios/Flutter/.last_build_id
+app/**/ios/Pods/
+app/**/ios/.symlinks/
+app/**/android/.gradle/
+app/**/android/captures/
+app/**/android/local.properties
+app/**/android/**/GeneratedPluginRegistrant.java
+app/**/android/key.properties
+app/**/*.g.dart
+app/**/*.freezed.dart
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.swp
+.DS_Store
+
+# Env & secrets
+.env
+.env.*
+*.pem
+*.p12
+google-services.json
+GoogleService-Info.plist
