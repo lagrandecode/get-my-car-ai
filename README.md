@@ -63,7 +63,7 @@ Rather than selling "a GPS tracker," we sell an ecosystem:
 │          GET MY CAR TRACKER                 │
 ├─────────────────────────────────────────────┤
 │ ESP32                                       │
-│ LTE Module (SIM7600 / A7670)                │
+│ LTE Module (SIM7670G / SIM7600 / A7670)     │
 │ GPS                                         │
 │ Nano SIM / eSIM                             │
 │ Accelerometer                               │
@@ -289,7 +289,7 @@ Once the core tracker is proven, expand hardware and platform capabilities:
 .
 ├── README.md          # System design (this file)
 ├── app/               # Flutter mobile app (iOS / Android)
-├── hardware/          # Tracker firmware & hardware docs (future)
+├── hardware/          # Waveshare ESP32-S3 SIM7670G firmware
 ├── backend/           # Cloud Functions & API (future)
 └── docs/              # Additional documentation (future)
 ```
@@ -298,7 +298,18 @@ Once the core tracker is proven, expand hardware and platform capabilities:
 
 ## Getting Started
 
-### Flutter App
+### 1. Hardware (Waveshare ESP32-S3 SIM7670G)
+
+USB power is enough for bring-up (no 18650 yet).
+
+```text
+hardware/01_at_bridge      → type AT commands to the modem
+hardware/02_bringup_check  → auto network + GPS check
+```
+
+Full steps: [`hardware/README.md`](hardware/README.md)
+
+### 2. Flutter App
 
 ```bash
 cd app

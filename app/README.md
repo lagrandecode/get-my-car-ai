@@ -1,17 +1,39 @@
-# get_my_car_ai
+# Flutter app — Get My Car AI
 
-A new Flutter project.
+Vehicle Intelligence Platform mobile client (iOS / Android).
 
-## Getting Started
+## Run
 
-This project is a starting point for a Flutter application.
+```bash
+cd app
+flutter pub get
+flutter run
+```
 
-A few resources to get you started if this is your first Flutter project:
+## Structure
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+```text
+lib/
+  main.dart
+  app.dart
+  theme/           Brand theme (teal / asphalt)
+  models/          Vehicle, Trip, Alert
+  data/            DemoStore (swap for Firebase later)
+  screens/         Vehicle · Trips · Alerts · Settings shell
+  widgets/         Map placeholder, chips, headers
+```
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Tabs
+
+| Tab | Purpose |
+|-----|---------|
+| Vehicle | Last location, parking, tracker battery, Find my car |
+| Trips | Trip history (demo) |
+| Alerts | Parking / battery / AI alerts (demo) |
+| Settings | Auth, tracker, subscription stubs |
+
+## Next
+
+1. Firebase Auth + Firestore live location  
+2. `google_maps_flutter` with API key  
+3. QR pairing for Waveshare tracker  
